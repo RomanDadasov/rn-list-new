@@ -16,6 +16,7 @@ export default function Index() {
           router.push('/gallery')
         }} title="Click" />
         <Link href={'/about'}>Go to About</Link>
+        <Link href={'/comments'}>Go to Comments</Link>
       </View>
     </ScrollView>
   );
